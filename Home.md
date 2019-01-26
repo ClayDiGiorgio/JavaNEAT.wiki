@@ -44,10 +44,10 @@ This is the parameters window, accessed by clicking on the parameters button fro
 
 ## Select Genome Window
 
-[[images/Screenshot%20from%202019-01-26%2012-42-45.png]]
+![](images/Screenshot%20from%202019-01-26%2012-42-45.png)
 
-[[images/Screenshot%20from%202019-01-26%2012-43-00.png]]
+![](images/Screenshot%20from%202019-01-26%2012-43-00.png)
 
-[[images/Screenshot%20from%202019-01-26%2012-43-08.png]]
+![](images/Screenshot%20from%202019-01-26%2012-43-08.png)
 
-[[images/Screenshot%20from%202019-01-26%2012-43-33.png]]
+![](images/Screenshot%20from%202019-01-26%2012-43-33.png)
