@@ -12,6 +12,6 @@ The menu bar is found along the top of the window, and is home to the key contro
 
 ## Parameters Window
 
-![](file:///home/clay/Documents/Screenshot%20from%202019-01-26%2012-39-43.png)
+![](images/Screenshot%20from%202019-01-26%2012-39-43.png)
 
 This is the parameters window, accessed by clicking on the parameters button from the main window.
