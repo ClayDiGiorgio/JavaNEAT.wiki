@@ -2,7 +2,7 @@
 
 ## Main Window
 
-![](file:///home/clay/Documents/Screenshot%20from%202019-01-26%2012-44-57.png)
+![](images/Screenshot%20from%202019-01-26%2012-44-57.png)
 
 Here we see the main view. This view is fully customizable by editing the DrawablePopulation.java source file found in the neatDraw package. Below, I will describe the window's default state.
 
