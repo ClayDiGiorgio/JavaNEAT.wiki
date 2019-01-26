@@ -1,5 +1,7 @@
 # Anatomy of the Program 
 
+**Note:** as the program runs, you will see the display flicker. This is normal. I created it this way so that the algorithm can run as close to max speed as possible. If you want to get rid of the flicker, please set the number next to the play button higher.
+
 For this explanation, I will assume that the reader has a basic understanding of genetic algorithms. This program was designed for developers who want to use them, specifically the NEAT algorithm.
 
 ## Main Window
@@ -12,11 +14,13 @@ Here we see the main view. This view is fully customizable by editing the Drawab
 
 The menu bar is found along the top of the window, and is home to the key controls. The _Refresh Display_ button will redraw the window in the event it encounters an error. This will be very clear, as one or more rectangular sections of the window will be filled with a solid light red color. The _Parameters_ button launches the Parameters Window, as described below. The ▶ or _Play_ button will start the simulation, and will become a ❚❚ or _Pause_ button while the simulation is running. If the user would like to slow down the simulation, enter a larger number in the text field to the right of this button. The higher the number, the slower the simulation will run. Next is the ❚▶ or _Iterate_ button. This will advance the simulation by one generation if it is currently paused. Finally is the generation counter. This will display what generation the simulation is currently on.
 
-## Population Display
+### Population Display
 
 The main view of this window is known as the _Population Display_. It is the large grid of colorful tiles that bumps up against the right side of the window. It displays the entire current population, each in the color that was assigned to its species. The user may click on any genome displayed to view it in the Select Genome Window, which is described below.
 
-## Species' Populations Graph
+The genomes are ordered left to right, top to bottom, by fitness.
+
+### Species' Populations Graph
 
 Just below the _Population Display_ is the _Species' Populations Graph_. This graph displays how the population size of each species has changed over time, where time (in generations) is on the X axis, and population size is represented by area. 
 
@@ -24,8 +28,26 @@ We can see in the above image that at the very start of the simulation, every in
 
 This graph is extremely helpful for fine tuning the species differentiation parameters. It allows the user to see how many species are existing at a given time and how long species tend to last, before going extinct, with a quick glance. 
 
+### Best Genome of All Time Tracker
+
+The view in the top left of the program is known as the _Best Genome of All Time Tracker_. As you can imagine, it records the genome with the highest raw fitness score that has been seen so far. It displays the genome's raw fitness (in scientific notation), how much it improved over the previous best genome, how long ago this genome was found, and a graphical representation of the genome. The user can click on this view to examine the recorded genome in the Select Genome Window.
+
+### Best Fitness Over Time Line Graph
+
+### Species List
+
 ## Parameters Window
 
 ![](images/Screenshot%20from%202019-01-26%2012-39-43.png)
 
 This is the parameters window, accessed by clicking on the parameters button from the main window.
+
+## Select Genome Window
+
+[[images/Screenshot%20from%202019-01-26%2012-42-45.png]]
+
+[[images/Screenshot%20from%202019-01-26%2012-43-00.png]]
+
+[[images/Screenshot%20from%202019-01-26%2012-43-08.png]]
+
+[[images/Screenshot%20from%202019-01-26%2012-43-33.png]]
