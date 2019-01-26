@@ -1,5 +1,7 @@
 # Anatomy of the Program 
 
+For this explanation, I will assume that the reader has a basic understanding of genetic algorithms. This program was designed for developers who want to use them, specifically the NEAT algorithm.
+
 ## Main Window
 
 ![](images/Screenshot%20from%202019-01-26%2012-44-57.png)
@@ -9,6 +11,18 @@ Here we see the main view. This view is fully customizable by editing the Drawab
 ### Menu Bar
 
 The menu bar is found along the top of the window, and is home to the key controls. The _Refresh Display_ button will redraw the window in the event it encounters an error. This will be very clear, as one or more rectangular sections of the window will be filled with a solid light red color. The _Parameters_ button launches the Parameters Window, as described below. The ▶ or _Play_ button will start the simulation, and will become a ❚❚ or _Pause_ button while the simulation is running. If the user would like to slow down the simulation, enter a larger number in the text field to the right of this button. The higher the number, the slower the simulation will run. Next is the ❚▶ or _Iterate_ button. This will advance the simulation by one generation if it is currently paused. Finally is the generation counter. This will display what generation the simulation is currently on.
+
+## Population Display
+
+The main view of this window is known as the _Population Display_. It is the large grid of colorful tiles that bumps up against the right side of the window. It displays the entire current population, each in the color that was assigned to its species. The user may click on any genome displayed to view it in the Select Genome Window, which is described below.
+
+## Species' Populations Graph
+
+Just below the _Population Display_ is the _Species' Populations Graph_. This graph displays how the population size of each species has changed over time, where time (in generations) is on the X axis, and population size is represented by area. 
+
+We can see in the above image that at the very start of the simulation, every individual was part of the blue species. As time went on, the size of the blue species' population gradually dwindled until about generation 40, when the blue species went extinct. We can also see that 3 generations ago, a new species, dark magenta, emerged. 
+
+This graph is extremely helpful for fine tuning the species differentiation parameters. It allows the user to see how many species are existing at a given time and how long species tend to last, before going extinct, with a quick glance. 
 
 ## Parameters Window
 
