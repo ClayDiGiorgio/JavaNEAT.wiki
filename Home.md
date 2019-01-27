@@ -34,7 +34,13 @@ The view in the top left of the program is known as the _Best Genome of All Time
 
 ### Best Fitness Over Time Line Graph
 
+Below the _Best Genome of All Time Tracker_ is the _Best Fitness Over Time Line Graph_. This is a simple line graph showing the raw fitness of the best genome on the vertical axis and time (in generations) on the horizontal axis.
+
 ### Species List
+
+This is the list found below the _Best Fitness Over Time Line Graph_. This is a scroll-able list with one entry for every species that currently exists. Every entry has a vertical rectangle - filled in with the respective species' color - and a list of numerical information: the raw fitness of the species' most fit member ever found, the number of individuals that are part of this species (the species' population), the raw fitness of the species' most fit member currently alive, the species' fitness multiplier, and the species' mutation multiplier. On the very right edge of this view, you can see the scrollbar. 
+
+When a species' entry is clicked, it brings up the species' representative in the Select Genome Window.
 
 ## Parameters Window
 
