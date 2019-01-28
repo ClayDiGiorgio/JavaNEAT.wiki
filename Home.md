@@ -46,14 +46,26 @@ When a species' entry is clicked, it brings up the species' representative in th
 
 ![](images/Screenshot%20from%202019-01-26%2012-39-43.png)
 
-This is the parameters window, accessed by clicking on the parameters button from the main window.
+This is the Parameters Window, accessed by clicking on the parameters button from the main window. From this window, the user can change any parameters defined in the Constants.java file. This works even without restarting the algorithm. 
+
+***This window is the biggest advantage to using this program.***
 
 ## Select Genome Window
 
 ![](images/Screenshot%20from%202019-01-26%2012-42-45.png)
 
+This is the Select Genome Window. It will allow the user to examine a particular genome in greater detail. Along the top are the control buttons for this window. First is the _Compare to_ button, which allows the user to compare the main genome being viewed to another genome. When the user clicks this button, the Select Genome Window will close, allowing the user to select another genome from any view (not just the _Population_ view).  
+
 ![](images/Screenshot%20from%202019-01-26%2012-43-00.png)
+
+The window will then reappear with the newly selected genome displayed smaller, on the bottom of the window. Also now displayed is the delta equation. Having the whole equation displayed (rather than just the delta value alone) will allow the user to more finely tune the C1, C2, and C3 values.
+
+If the user wants to return the Select Genome Window to a single-genome view, simply click the _Clear compare genome_ button.
 
 ![](images/Screenshot%20from%202019-01-26%2012-43-08.png)
 
+Next, the _Toggle weights_ button will disable the connection weights from being displayed. This allows for a less cluttered view of the genome.
+
 ![](images/Screenshot%20from%202019-01-26%2012-43-33.png)
+
+Finally, the most important button of all, the _Print code for this genome_ button. This button will print a block of code to the console that will construct an identical clone of the currently viewed genome.
